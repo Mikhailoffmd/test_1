@@ -1,0 +1,28 @@
+{
+  "__type__": "cc.SpriteFrame",
+  "content": {
+    "name": "reels_background",
+    "texture": "e3a5aa73-f34c-4572-bb1b-9d145b80fef3",
+    "atlas": "",
+    "rect": [
+      4,
+      7,
+      712,
+      372
+    ],
+    "offset": [
+      0,
+      -3
+    ],
+    "originalSize": [
+      720,
+      380
+    ],
+    "capInsets": [
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+}
